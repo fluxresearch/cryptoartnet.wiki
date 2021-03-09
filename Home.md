@@ -10,7 +10,7 @@ The COVID-19 Pandemic forced some downtime in early 2020 and Smith decided to go
 
 In many respects a fairly simple project, CryptoArtNet is meant to bring together cryptoartists working on any blockchain or platform whether new to the game or an OG and to offer cryptoart fans and collectors a way to discover new artists.
 
-In addition to the Artist Directory, CryptoArtNet maintains [NFT Art Releases](https://www.cryptoartnet.com/news/nft-art/) where members can post an NFT for sale on the site each day and have it tweeted to multiple related Twitter accounts with over 6000 combined followers.
+In addition to the Artist Directory, updated by the artists themselves, CryptoArtNet maintains [NFT Art Releases](https://www.cryptoartnet.com/news/nft-art/) where members can post an NFT for sale on the site each day and have it tweeted to multiple related Twitter accounts with over 6000 combined followers.
 
 CryptoArtNet also maintains a Web 1.0 style [link directory](https://www.cryptoartnet.com/cryptoart-sites/) offering access to basic information about the growing world of cryptoart. Currently the highest trafficked page on CryptoArtNet is the [Crypto Art Marketplaces and Platforms](https://www.cryptoartnet.com/cryptoart-sites/marketplaces-platforms/) guide.
 
